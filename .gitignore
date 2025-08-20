@@ -73,3 +73,62 @@ $RECYCLE.BIN/
 en.txt
 scrap.txt
 combined.txt
+#Swift Project specific:
+
+# Created by https://www.toptal.com/developers/gitignore/api/swift,xcode
+# Edit at https://www.toptal.com/developers/gitignore?templates=swift,xcode
+
+### Swift ###
+# Standard Swift build directory
+.build/
+
+# Package manager files
+Packages/
+*.xcodeproj
+xcuserdata/
+*.xcworkspace
+
+### Xcode ###
+# Xcode
+#
+# gitignore contributors: remember to update Xcode.gitignore, Swift.gitignore,
+# and Objective-C.gitignore if you change this file.
+
+## User-specific files
+*.xcuserdatad
+*.xcschemes
+*.moved-aside
+
+## Build generated
+DerivedData/
+Build/
+*~.nib/
+
+## Various settings
+*.xsettings
+
+## Other
+*.app
+*.app.dSYM
+*.ipa
+*.zip
+
+# Swift Package Manager
+#
+# Add this line if you want to avoid checking in source code from Swift Package Manager dependencies.
+# Packages/
+# Package.resolved
+
+# Exceptions to the above rules
+#
+# If you want to share your project settings, uncomment this line
+# !(*.xcodeproj)
+
+### Xcode Patch ###
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+
+# Mac machine files
+.DS_Store
+
+# End of https://www.toptal.com/developers/gitignore/api/swift,xcode
